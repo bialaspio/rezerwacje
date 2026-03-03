@@ -1,0 +1,9 @@
+
+{
+  "host": "localhost",
+  "port": "5432",
+  "dbname": "LogoManager",
+  "user": "postgres",
+  "password": "AAAbbb123",
+  "log_level": 0
+}

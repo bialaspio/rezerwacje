@@ -1,0 +1,5 @@
+{
+  "name": "LogoManager_v001_20251123",
+  "description": "System zarządzania gabinetem logopedycznym. Obsługa wizyt i kartoteka pacjentów.",
+  "requestFramePermissions": []
+}
